@@ -1,5 +1,5 @@
-# example
+# LACP-force-up
 
-This pack is primarily a template intended to help pack publishers put together their own packs and pack release workflows.
+This configlet is used to ensure the ae interface comes up regardless of whether it has seen LACP BPDUs or not
 
-It a simple example which creates a single _configlet_ in the Apstra global catalog.
+This is a requirement for PXE boot
